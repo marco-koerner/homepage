@@ -6,6 +6,7 @@ Onepager unter marcokoerner.com (GitHub Pages, öffentlich). Lies zuerst `README
 
 - Änderungen auf eigenem Branch als Pull Request; Marcos Merge ist die Freigabe.
 - `phrasenmaeher/merkmale.js` nie von Hand ändern; die Action „Merkmale aktualisieren“ erzeugt sie aus `merkmale.md` im Repo `marco-koerner/phrasenmaeher`.
+- Farben und Hausschrift (IBM Plex Sans) kommen aus `marco-koerner/corporate-design`; Änderungen dort beginnen, hier nachziehen. Die Dateien in `fonts/` müssen byteweise denen aus `corporate-design/schrift/` entsprechen.
 - Die Seite setzt keine Cookies und lädt nichts von fremden Servern. Keine externen Skripte, Schriften oder Zähler einbauen; die Fußzeile sagt das zu, und es muss stimmen.
 
 ## Seitentexte
