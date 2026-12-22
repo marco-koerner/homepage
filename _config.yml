@@ -1,0 +1,8 @@
+title: Marco Körner
+url: https://marcokoerner.com
+timezone: Europe/Berlin
+permalink: /texte/:title/
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: text}
+exclude: [README.md, CLAUDE.md]
