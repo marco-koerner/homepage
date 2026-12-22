@@ -5,6 +5,7 @@ Seite unter marcokoerner.com (GitHub Pages, öffentlich). Lies zuerst `README.md
 ## Ablauf
 
 - Änderungen auf eigenem Branch als Pull Request; Marcos Merge ist die Freigabe.
+- Einzige Ausnahme: Texte, die Marco auf LinkedIn schon veröffentlicht hat. Sie kommen automatisch dazu, und Claude mergt selbst, wenn der Pull Request nur Dateien unter `_posts/` ändert, der Text dem erschienenen Wortlaut entspricht und Titel und Teaser Sätze daraus sind. Klartextzeilen entfallen dafür.
 - Farben und Hausschrift (IBM Plex Sans) kommen aus `marco-koerner/corporate-design`; Änderungen dort beginnen, hier nachziehen. Die Dateien in `fonts/` müssen byteweise denen aus `corporate-design/schrift/` entsprechen.
 - Die Seite setzt keine Cookies und lädt nichts von fremden Servern. Keine externen Skripte, Schriften oder Zähler einbauen; die Fußzeile sagt das zu, und es muss stimmen.
 
