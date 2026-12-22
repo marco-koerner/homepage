@@ -2,6 +2,8 @@
 title: 'Wenn ein Förderstopp nur einzelne Fächer trifft'
 teaser: 'Die AfD will Forschung zur Kritischen Rassismustheorie die Bundesmittel streichen. Ich komme aus der Naturwissenschaft und denke dabei zuerst, dass „mich“ das nicht betrifft.'
 linkedin: 'https://www.linkedin.com/feed/update/urn:li:share:7535595221720625152/'
+bluesky: 'https://bsky.app/profile/marcokoerner.com/post/3n42r7nyzht2y'
+mastodon: 'https://mastodon.social/@marcokoerner/117743739642247299'
 ---
 
 Die AfD-Fraktion hat im Bundestag beantragt, Studiengänge und Forschungsprojekte zur Kritischen Rassismustheorie „und verwandter Konzepte“ ermitteln zu lassen und ihnen die Bundesmittel zu streichen; die Länder sollen dasselbe tun. Die Wissenschaftsfreiheit sei dadurch nicht eingeschränkt, weil diese Forschung ja nicht verboten, sondern nur nicht mehr aus Steuermitteln bezahlt werden soll, steht im Antrag, den man als Drucksache 21/9204 vom 12. November hier nachlesen kann: <https://dserver.bundestag.de/btd/21/092/2109204.pdf>

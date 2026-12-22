@@ -2,6 +2,8 @@
 title: 'Eine Studie beantwortet eine Frage und nicht alle'
 teaser: 'Gegen jede Studie lässt sich einwenden, dass sie nicht etwas anderes untersucht hat, was einem selbst aber viel wichtiger ist.'
 linkedin: 'https://www.linkedin.com/feed/update/urn:li:activity:7529072368347099137/'
+bluesky: 'https://bsky.app/profile/marcokoerner.com/post/3mzkykayapa2b'
+mastodon: 'https://mastodon.social/@marcokoerner/117558390042639098'
 ---
 
 Vorletzte Woche habe ich auch auf Bluesky über das Experiment geschrieben, das zu dem Ergebnis kam, dass Forschende, die unter dem Post eines Kollegen belästigende Kommentare lasen, danach mehr Angst hatten, selbst angegriffen zu werden.

@@ -1,0 +1,6 @@
+<article class="karte">
+  <p class="zeit">{% include datum.html d=include.t.date %}</p>
+  <h3><a href="{{ include.t.url }}">{{ include.t.title }}</a></h3>
+  <p>{{ include.t.teaser }}</p>
+  {% include kanaele.html t=include.t %}
+</article>

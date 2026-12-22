@@ -2,10 +2,9 @@
 layout: text
 title: Texte
 ---
-<ul class="texte">
+<div class="karten">
   {%- for t in site.posts %}
-  <li><a href="{{ t.url }}">{{ t.title }}</a>
-    <span class="zeit">{% include datum.html d=t.date %}</span></li>
+  {% include karte.html t=t %}
   {%- endfor %}
-</ul>
+</div>
 <p class="mehr"><a href="/feed.xml">RSS-Feed</a></p>

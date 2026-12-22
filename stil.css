@@ -92,21 +92,32 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--hell);outline-offse
 .block + .block{margin-top:40px;}
 
 /* ── Texte ──────────────────────────────────────────────── */
-.texte{list-style:none;}
-.texte li{padding:14px 0;border-top:1px solid var(--kante);}
-.texte li:first-child{border-top:none;padding-top:0;}
-.texte a{color:var(--tief);font-weight:500;text-decoration:none;}
-.texte a:hover{text-decoration:underline;text-underline-offset:3px;}
-.texte .zeit,.vermerk{display:block;color:var(--text-leise);font-size:15px;}
+.karten{display:grid;gap:16px;}
+.karte{position:relative;background:var(--papier);border:1px solid var(--kante);
+  border-left:4px solid var(--hell);border-radius:4px;padding:22px 24px;
+  transition:border-color .18s ease;}
+.karte:hover{border-color:var(--hell);}
+.karte .zeit{font-size:14px;color:var(--text-leise);}
+.karte h3{font-size:20px;font-weight:600;line-height:1.3;margin:4px 0 8px;}
+.karte h3 a{color:var(--tief);text-decoration:none;}
+.karte h3 a::after{content:"";position:absolute;inset:0;}
+.kanaele{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+.kanaele a{position:relative;z-index:1;display:inline-flex;align-items:center;gap:7px;
+  padding:5px 12px;border:1px solid var(--kante);border-radius:4px;
+  color:var(--tief);font-size:14px;font-weight:500;text-decoration:none;
+  background:var(--papier);transition:border-color .18s ease;}
+.kanaele a:hover{border-color:var(--tief);}
+.kanaele svg{width:14px;height:14px;flex-shrink:0;}
+.dazu{margin-top:36px;padding-top:24px;border-top:1px solid var(--kante);
+  font-size:15px;color:var(--text-leise);}
 .mehr{margin-top:22px;}
-.fliess a,.mehr a,.vermerk a{color:var(--tief);text-underline-offset:2px;overflow-wrap:anywhere;}
+.fliess > p a,.mehr a{color:var(--tief);text-underline-offset:2px;overflow-wrap:anywhere;}
 .kopf--klein{padding:36px 0 40px;}
 .kopf--klein a{color:rgba(255,255,255,.72);text-decoration:none;font-size:15px;font-weight:500;}
 .kopf--klein a:hover{color:var(--papier);}
 .kopf--klein h1{font-size:clamp(26px,4.6vw,36px);font-weight:600;line-height:1.2;
   letter-spacing:-.015em;margin-top:22px;}
 .kopf--klein p{margin-top:14px;font-size:15px;color:rgba(255,255,255,.72);}
-.vermerk{margin-top:32px;}
 
 @media (max-width:600px){
   .kopf{padding:56px 0 40px;border-bottom-width:7px;}

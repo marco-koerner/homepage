@@ -1,0 +1,11 @@
+<p class="kanaele">
+  {%- if include.t.linkedin %}
+  <a href="{{ include.t.linkedin }}" rel="noopener">{% include icon-linkedin.svg %}LinkedIn</a>
+  {%- endif %}
+  {%- if include.t.bluesky %}
+  <a href="{{ include.t.bluesky }}" rel="noopener">{% include icon-bluesky.svg %}Bluesky</a>
+  {%- endif %}
+  {%- if include.t.mastodon %}
+  <a href="{{ include.t.mastodon }}" rel="noopener">{% include icon-mastodon.svg %}Mastodon</a>
+  {%- endif %}
+</p>
