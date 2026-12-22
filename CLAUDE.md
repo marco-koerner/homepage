@@ -1,6 +1,6 @@
 # Arbeitsregeln für Claude in diesem Repo
 
-Onepager unter marcokoerner.com (GitHub Pages, öffentlich). Lies zuerst `README.md`.
+Seite unter marcokoerner.com (GitHub Pages, öffentlich). Lies zuerst `README.md`.
 
 ## Ablauf
 

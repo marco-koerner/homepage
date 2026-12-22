@@ -1,0 +1,23 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>{{ site.title | xml_escape }}</title>
+<link>{{ site.url }}/texte/</link>
+<description>Texte von Marco Körner</description>
+<language>de</language>
+<atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+{%- for t in site.posts limit:20 %}
+<item>
+<title>{{ t.title | xml_escape }}</title>
+<link>{{ site.url }}{{ t.url }}</link>
+<guid isPermaLink="true">{{ site.url }}{{ t.url }}</guid>
+<pubDate>{{ t.date | date_to_rfc822 }}</pubDate>
+<description>{{ t.teaser | xml_escape }}</description>
+<content:encoded>{{ t.content | xml_escape }}</content:encoded>
+</item>
+{%- endfor %}
+</channel>
+</rss>

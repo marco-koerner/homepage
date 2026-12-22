@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title | escape }} – Dr. Marco Körner</title>
+{%- if page.teaser %}
+<meta name="description" content="{{ page.teaser | escape }}">
+{%- endif %}
+<meta property="og:title" content="{{ page.title | escape }}">
+{%- if page.teaser %}
+<meta property="og:description" content="{{ page.teaser | escape }}">
+{%- endif %}
+<meta property="og:image" content="{{ site.url }}/foto.jpg">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="stylesheet" href="/stil.css">
+<link rel="alternate" type="application/rss+xml" title="Texte von Marco Körner" href="/feed.xml">
+</head>
+<body>
+
+<header class="kopf kopf--klein">
+  <div class="spalte">
+    <a href="/">Dr. Marco Körner</a>
+    <h1>{{ page.title }}</h1>
+    {%- if page.date %}
+    <p>{% include datum.html d=page.date %}</p>
+    {%- endif %}
+  </div>
+</header>
+
+<main>
+<article class="teil">
+  <div class="spalte">
+    <div class="fliess">
+{{ content }}
+    </div>
+    {%- if page.linkedin %}
+    <div class="dazu">
+      <p>Dazu habe ich gepostet auf:</p>
+      {% include kanaele.html t=page %}
+    </div>
+    {%- endif %}
+    {%- if page.date %}
+    <p class="mehr"><a href="/texte/">Alle Texte</a></p>
+    {%- endif %}
+  </div>
+</article>
+</main>
+
+<section class="recht">
+  <div class="spalte">
+    <p><a href="/#impressum">Impressum</a> · <a href="/#datenschutz">Datenschutz</a></p>
+  </div>
+</section>
+
+</body>
+</html>

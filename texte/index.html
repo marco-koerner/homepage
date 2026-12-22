@@ -1,0 +1,10 @@
+---
+layout: text
+title: Texte
+---
+<div class="karten">
+  {%- for t in site.posts %}
+  {% include karte.html t=t %}
+  {%- endfor %}
+</div>
+<p class="mehr"><a href="/feed.xml">RSS-Feed</a></p>
