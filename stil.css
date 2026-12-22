@@ -50,8 +50,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--hell);outline-offse
   border:2px solid rgba(255,255,255,.18);}
 .kopf-name{font-size:15px;font-weight:500;color:rgba(255,255,255,.62);
   margin-bottom:14px;letter-spacing:.01em;}
-.kopf-claim{font-size:clamp(30px,5.6vw,44px);font-weight:600;
-  line-height:1.16;letter-spacing:-.02em;max-width:9.5em;}
+.kopf-claim{font-size:clamp(26px,8vw,44px);font-weight:600;
+  line-height:1.16;letter-spacing:-.02em;}
 .kopf-sub{margin-top:24px;font-size:17px;color:rgba(255,255,255,.72);
   max-width:34em;line-height:1.7;}
 
