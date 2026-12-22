@@ -110,8 +110,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--hell);outline-offse
 .kanaele svg{width:14px;height:14px;flex-shrink:0;}
 .dazu{margin-top:36px;padding-top:24px;border-top:1px solid var(--kante);
   font-size:15px;color:var(--text-leise);}
-.mehr{margin-top:22px;}
-.fliess > p a,.mehr a{color:var(--tief);text-underline-offset:2px;overflow-wrap:anywhere;}
+.kanaele--feed{margin-top:22px;}
+.fliess > p a{color:var(--tief);text-underline-offset:2px;overflow-wrap:anywhere;}
 .kopf--klein{padding:36px 0 40px;}
 .kopf--klein a{color:rgba(255,255,255,.72);text-decoration:none;font-size:15px;font-weight:500;}
 .kopf--klein a:hover{color:var(--papier);}
