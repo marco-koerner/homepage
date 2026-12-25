@@ -1,5 +1,5 @@
 ---
-title: 'Diesmal soll die Wissenschaft den Grund für den Förderstopp selbst liefern'
+title: 'Die Wissenschaft soll den Grund für den Förderstopp selbst liefern'
 teaser: 'Geophysik oder Elektrochemie wird ja auch nicht auf ihre Wissenschaftlichkeit überprüft, wenn eine politische Partei das fordert.'
 linkedin: 'https://www.linkedin.com/feed/update/urn:li:share:7541393463934750720/'
 ---
